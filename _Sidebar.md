@@ -10,3 +10,13 @@
 
 </div>
 </details>
+<details>
+<summary>💾 참고자료</summary>
+<div markdown="1">
+
+* [AI](AI-참고자료)
+* [Front-end / Back-end](Front-Back-참고자료)
+
+
+</div>
+</details>
