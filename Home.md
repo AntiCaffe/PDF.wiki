@@ -10,6 +10,16 @@
 
 ## 프로젝트 팀
 
+### 구성원
+
+| Role                | GitHub  | Email   |
+| ------------------  | ------- | ------- |
+| AI Developer Ⅰ     | [AntiCaffe](https://github.com/AntiCaffe) | None    |
+| AI Developer Ⅱ     | [ivneld](https://github.com/ivneld)| None    |
+| Front-end Developer | [ParkJae-sung](https://github.com/ParkJae-sung)| None    |
+| Back-end Developer  | [youhs1125](https://github.com/youhs1125) | None    |
+
+
 ## 위키 목차
 1. 개요
    * [시스템 구성도](시스템-구성도)
