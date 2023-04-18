@@ -15,9 +15,9 @@
 | Role                | GitHub  | Email   |
 | ------------------  | ------- | ------- |
 | AI Developer        | [AntiCaffe](https://github.com/AntiCaffe), [ivneld](https://github.com/ivneld) | None    |
-| Front-end Developer | [ParkJae-sung](https://github.com/ParkJae-sung)| None    |
+| Front-end Developer | [jspark9708](https://github.com/jspark9708)| None    |
 | Back-end Developer  | [youhs1125](https://github.com/youhs1125) | None    |
-| Document Management  | [AntiCaffe](https://github.com/AntiCaffe), [ivneld](https://github.com/ivneld), [youhs1125](https://github.com/youhs1125), [ParkJae-sung](https://github.com/ParkJae-sung) | None    |
+| Document Management  | [AntiCaffe](https://github.com/AntiCaffe), [ivneld](https://github.com/ivneld), [youhs1125](https://github.com/youhs1125), [jspark9708](https://github.com/jspark9708) | None    |
 
 ## 위키 목차
 1. 개요
